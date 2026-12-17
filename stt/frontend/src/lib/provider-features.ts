@@ -18,6 +18,7 @@ export const ALL_PROVIDERS_LIST = [
   "smallest",
   "xai",
   "inworld",
+  "sarj",
 ] as const;
 export type ProviderName = (typeof ALL_PROVIDERS_LIST)[number];
 
@@ -50,6 +51,7 @@ export const PROVIDER_ICON_FILES: Record<ProviderGroup, string> = {
   smallest: "smallest-icon.svg",
   xai: "xai-icon.png",
   inworld: "inworld-icon.png",
+  sarj: "sarj-icon.png",
 };
 
 export const getProviderIcon = (provider: ProviderName): string =>

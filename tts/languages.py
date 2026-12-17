@@ -12,7 +12,7 @@ text — so they are listed for every language (see AUTO_DETECT_PROVIDERS).
 LANGUAGE_MAP: dict[str, dict[str, str]] = {
     "af": {"google": "af-ZA", "google:3.8-flash": "af-ZA", "google:3.8-flash-lite": "af-ZA", "google:3.1-flash": "af-ZA", "soniox": "af", "elevenlabs": "af", "elevenlabs:v4": "af", "azure": "af-ZA"},
     "sq": {"google": "sq-AL", "google:3.8-flash": "sq-AL", "google:3.8-flash-lite": "sq-AL", "google:3.1-flash": "sq-AL", "soniox": "sq", "azure": "sq-AL"},
-    "ar": {"google": "ar-EG", "google:3.8-flash": "ar-EG", "google:3.8-flash-lite": "ar-EG", "google:3.1-flash": "ar-EG", "soniox": "ar", "elevenlabs": "ar", "elevenlabs:v4": "ar", "cartesia": "ar", "azure": "ar-SA", "xai": "ar-EG", "smallest": "ar", "smallest:pro": "ar"},
+    "ar": {"google": "ar-EG", "google:3.8-flash": "ar-EG", "google:3.8-flash-lite": "ar-EG", "google:3.1-flash": "ar-EG", "soniox": "ar", "elevenlabs": "ar", "elevenlabs:v4": "ar", "cartesia": "ar", "azure": "ar-SA", "xai": "ar-EG", "smallest": "ar", "smallest:pro": "ar", "sarj": "ar"},
     "az": {"google": "az-AZ", "google:3.8-flash": "az-AZ", "google:3.8-flash-lite": "az-AZ", "google:3.1-flash": "az-AZ", "soniox": "az", "elevenlabs": "az", "elevenlabs:v4": "az", "azure": "az-AZ"},
     "eu": {"google": "eu-ES", "google:3.8-flash": "eu-ES", "google:3.8-flash-lite": "eu-ES", "google:3.1-flash": "eu-ES", "soniox": "eu", "azure": "eu-ES"},
     "be": {"google": "be-BY", "google:3.8-flash": "be-BY", "google:3.8-flash-lite": "be-BY", "google:3.1-flash": "be-BY", "soniox": "be", "elevenlabs": "be", "elevenlabs:v4": "be"},
@@ -25,7 +25,7 @@ LANGUAGE_MAP: dict[str, dict[str, str]] = {
     "cs": {"google": "cs-CZ", "google:3.8-flash": "cs-CZ", "google:3.8-flash-lite": "cs-CZ", "google:3.1-flash": "cs-CZ", "soniox": "cs", "elevenlabs": "cs", "elevenlabs:v4": "cs", "cartesia": "cs", "azure": "cs-CZ"},
     "da": {"google": "da-DK", "google:3.8-flash": "da-DK", "google:3.8-flash-lite": "da-DK", "google:3.1-flash": "da-DK", "soniox": "da", "elevenlabs": "da", "elevenlabs:v4": "da", "cartesia": "da", "azure": "da-DK"},
     "nl": {"deepgram": "aura-2-beatrix-nl", "google": "nl-NL", "google:3.8-flash": "nl-NL", "google:3.8-flash-lite": "nl-NL", "google:3.1-flash": "nl-NL", "soniox": "nl", "elevenlabs": "nl", "elevenlabs:v4": "nl", "cartesia": "nl", "azure": "nl-NL", "smallest": "nl", "smallest:pro": "nl"},
-    "en": {"deepgram": "aura-2-thalia-en", "google": "en-US", "google:3.8-flash": "en-US", "google:3.8-flash-lite": "en-US", "google:3.1-flash": "en-US", "soniox": "en", "elevenlabs": "en", "elevenlabs:v4": "en", "cartesia": "en", "azure": "en-US", "xai": "en", "smallest": "en", "smallest:pro": "en"},
+    "en": {"deepgram": "aura-2-thalia-en", "google": "en-US", "google:3.8-flash": "en-US", "google:3.8-flash-lite": "en-US", "google:3.1-flash": "en-US", "soniox": "en", "elevenlabs": "en", "elevenlabs:v4": "en", "cartesia": "en", "azure": "en-US", "xai": "en", "smallest": "en", "smallest:pro": "en", "sarj": "en"},
     "et": {"google": "et-EE", "google:3.8-flash": "et-EE", "google:3.8-flash-lite": "et-EE", "google:3.1-flash": "et-EE", "soniox": "et", "elevenlabs": "et", "elevenlabs:v4": "et", "azure": "et-EE"},
     "fi": {"google": "fi-FI", "google:3.8-flash": "fi-FI", "google:3.8-flash-lite": "fi-FI", "google:3.1-flash": "fi-FI", "soniox": "fi", "elevenlabs": "fi", "elevenlabs:v4": "fi", "cartesia": "fi", "azure": "fi-FI", "smallest:pro": "fi"},
     "fr": {"deepgram": "aura-2-agathe-fr", "google": "fr-FR", "google:3.8-flash": "fr-FR", "google:3.8-flash-lite": "fr-FR", "google:3.1-flash": "fr-FR", "soniox": "fr", "elevenlabs": "fr", "elevenlabs:v4": "fr", "cartesia": "fr", "azure": "fr-FR", "xai": "fr", "smallest": "fr", "smallest:pro": "fr"},
@@ -69,7 +69,7 @@ LANGUAGE_MAP: dict[str, dict[str, str]] = {
     "th": {"google": "th-TH", "google:3.8-flash": "th-TH", "google:3.8-flash-lite": "th-TH", "google:3.1-flash": "th-TH", "soniox": "th", "elevenlabs": "th", "elevenlabs:v4": "th", "cartesia": "th", "azure": "th-TH"},
     "tr": {"google": "tr-TR", "google:3.8-flash": "tr-TR", "google:3.8-flash-lite": "tr-TR", "google:3.1-flash": "tr-TR", "soniox": "tr", "elevenlabs": "tr", "elevenlabs:v4": "tr", "cartesia": "tr", "azure": "tr-TR", "xai": "tr", "smallest:pro": "tr"},
     "uk": {"google": "uk-UA", "google:3.8-flash": "uk-UA", "google:3.8-flash-lite": "uk-UA", "google:3.1-flash": "uk-UA", "soniox": "uk", "elevenlabs": "uk", "elevenlabs:v4": "uk", "cartesia": "uk", "azure": "uk-UA"},
-    "ur": {"google": "ur-PK", "google:3.8-flash": "ur-PK", "google:3.8-flash-lite": "ur-PK", "google:3.1-flash": "ur-PK", "soniox": "ur", "elevenlabs": "ur", "elevenlabs:v4": "ur", "cartesia": "ur", "azure": "ur-PK"},
+    "ur": {"google": "ur-PK", "google:3.8-flash": "ur-PK", "google:3.8-flash-lite": "ur-PK", "google:3.1-flash": "ur-PK", "soniox": "ur", "elevenlabs": "ur", "elevenlabs:v4": "ur", "cartesia": "ur", "azure": "ur-PK", "sarj": "ur"},
     "vi": {"google": "vi-VN", "google:3.8-flash": "vi-VN", "google:3.8-flash-lite": "vi-VN", "google:3.1-flash": "vi-VN", "soniox": "vi", "elevenlabs": "vi", "elevenlabs:v4": "vi", "cartesia": "vi", "azure": "vi-VN", "xai": "vi", "smallest:pro": "vi"},
     "cy": {"google:3.8-flash": "cy-GB", "google:3.8-flash-lite": "cy-GB", "google:3.1-flash": "cy-GB", "soniox": "cy", "elevenlabs": "cy", "elevenlabs:v4": "cy", "azure": "cy-GB"},  # Gemini 2.5 TTS has no Welsh
     "or": {"google": "or-IN", "google:3.8-flash": "or-IN", "google:3.8-flash-lite": "or-IN", "google:3.1-flash": "or-IN", "cartesia": "or", "smallest:pro": "or", "elevenlabs:v4": "or"},  # Odia
@@ -117,6 +117,7 @@ def is_language_supported(language: str, provider: str) -> bool:
         "google:3.1-flash",
         "smallest",
         "smallest:pro",
+        "sarj",
         "soniox",
         "xai",
     ):

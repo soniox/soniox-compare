@@ -23,6 +23,7 @@ _CRED_ENV = {
     "xai": "XAI_API_KEY",
     "azure": "AZURE_API_KEY",
     "google": "GOOGLE_API_KEY",
+    "sarj": "SARJ_STT_API_KEY",
 }
 
 
@@ -142,6 +143,14 @@ def get_xai_service_config():
     )
 
 
+def get_sarj_service_config():
+    return ServiceConfig(
+        api_key=_require_key("sarj"),
+        websocket_url="wss://sarj-stt-v2.sarj.ai/stream",
+        model="sarj-stt-v2",
+    )
+
+
 def get_azure_service_config():
     return ServiceConfig(
         api_key=_require_key("azure"),
@@ -174,6 +183,7 @@ _SERVICE_CONFIG_FACTORIES = {
     "smallest": get_smallest_service_config,
     "xai": get_xai_service_config,
     "inworld": get_inworld_service_config,
+    "sarj": get_sarj_service_config,
     "assembly:streaming": get_assembly_streaming_service_config,
     "openai:whisper": get_openai_whisper_service_config,
 }

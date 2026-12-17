@@ -9,7 +9,7 @@ every entry.
 
 LANGUAGE_MAP: dict[str, dict[str, str]] = {
     "af": {"soniox": "af", "azure": "af-ZA", "elevenlabs": "af", "google": "af-ZA", "openai": "af"},
-    "ar": {"soniox": "ar", "assembly": "ar", "azure": "ar-AE", "deepgram": "ar", "elevenlabs": "ar", "google": "ar-EG", "inworld": "ar", "meta": "Arabic", "openai": "ar", "speechmatics": "ar", "xai": "ar"},
+    "ar": {"soniox": "ar", "assembly": "ar", "azure": "ar-AE", "deepgram": "ar", "elevenlabs": "ar", "google": "ar-EG", "inworld": "ar", "meta": "Arabic", "openai": "ar", "sarj": "ar", "speechmatics": "ar", "xai": "ar"},
     "az": {"soniox": "az", "azure": "az-AZ", "elevenlabs": "az", "google": "az-AZ", "openai": "az"},
     "be": {"soniox": "be", "deepgram": "be", "elevenlabs": "be", "google": "be-BY", "openai": "be", "speechmatics": "be"},
     "bg": {"soniox": "bg", "azure": "bg-BG", "deepgram": "bg", "elevenlabs": "bg", "google": "bg-BG", "openai": "bg", "speechmatics": "bg"},
@@ -21,7 +21,7 @@ LANGUAGE_MAP: dict[str, dict[str, str]] = {
     "da": {"meta": "Danish", "soniox": "da", "assembly": "da", "azure": "da-DK", "deepgram": "da", "elevenlabs": "da", "google": "da-DK", "inworld": "da", "openai": "da", "speechmatics": "da", "xai": "da"},
     "de": {"soniox": "de", "assembly": "de", "assembly:streaming": "de", "azure": "de-DE", "deepgram": "de", "elevenlabs": "de", "google": "de-DE", "inworld": "de", "meta": "German", "openai": "de", "smallest": "de", "speechmatics": "de", "xai": "de"},
     "el": {"soniox": "el", "azure": "el-GR", "deepgram": "el", "elevenlabs": "el", "google": "el-GR", "inworld": "el", "openai": "el", "speechmatics": "el"},
-    "en": {"soniox": "en", "assembly": "en", "assembly:streaming": "en", "azure": "en-US", "cartesia": "en", "deepgram": "en", "elevenlabs": "en", "google": "en-US", "inworld": "en", "meta": "English", "openai": "en", "smallest": "en", "speechmatics": "en", "xai": "en"},
+    "en": {"soniox": "en", "assembly": "en", "assembly:streaming": "en", "azure": "en-US", "cartesia": "en", "deepgram": "en", "elevenlabs": "en", "google": "en-US", "inworld": "en", "meta": "English", "openai": "en", "sarj": "en", "smallest": "en", "speechmatics": "en", "xai": "en"},
     "es": {"soniox": "es", "assembly": "es", "assembly:streaming": "es", "azure": "es-ES", "cartesia": "es", "deepgram": "es", "elevenlabs": "es", "google": "es-419", "inworld": "es", "meta": "Spanish", "openai": "es", "smallest": "es", "speechmatics": "es", "xai": "es"},
     "et": {"soniox": "et", "azure": "et-EE", "deepgram": "et", "elevenlabs": "et", "google": "et-EE", "openai": "et", "speechmatics": "et"},
     "eu": {"elevenlabs": "eu", "soniox": "eu", "azure": "eu-ES", "speechmatics": "eu"},
@@ -65,7 +65,7 @@ LANGUAGE_MAP: dict[str, dict[str, str]] = {
     "tl": {"soniox": "tl", "azure": "fil-PH", "deepgram": "tl", "elevenlabs": "fil", "google": "fil-PH", "inworld": "fil", "meta": "Tagalog", "openai": "tl", "xai": "fil"},
     "tr": {"soniox": "tr", "assembly": "tr", "azure": "tr-TR", "deepgram": "tr", "elevenlabs": "tr", "google": "tr-TR", "inworld": "tr", "meta": "Turkish", "openai": "tr", "speechmatics": "tr", "xai": "tr"},
     "uk": {"soniox": "uk", "azure": "uk-UA", "deepgram": "uk", "elevenlabs": "uk", "google": "uk-UA", "openai": "uk", "speechmatics": "uk"},
-    "ur": {"soniox": "ur", "assembly": "ur", "azure": "ur-IN", "deepgram": "ur", "elevenlabs": "ur", "openai": "ur", "speechmatics": "ur"},
+    "ur": {"soniox": "ur", "assembly": "ur", "azure": "ur-IN", "deepgram": "ur", "elevenlabs": "ur", "openai": "ur", "sarj": "ur", "speechmatics": "ur"},
     "vi": {"soniox": "vi", "assembly": "vi", "azure": "vi-VN", "deepgram": "vi", "elevenlabs": "vi", "google": "vi-VN", "inworld": "vi", "meta": "Vietnamese", "openai": "vi", "speechmatics": "vi", "xai": "vi"},
     "zh": {"soniox": "zh", "assembly": "zh", "azure": "zh-CN", "deepgram": "zh", "elevenlabs": "zh", "google": "cmn-Hans-CN", "inworld": "zh", "meta": "Mandarin Chinese", "openai": "zh", "smallest": "zh", "speechmatics": "cmn"},
     "hy": {"azure": "hy-AM", "google": "hy-AM"},  # Armenian

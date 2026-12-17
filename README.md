@@ -80,6 +80,8 @@ A key is only needed for providers you run. Google TTS still uses a service-acco
 | `FISH_API_KEY`                   |     |  ●  |           | Fish Audio               |
 | `INWORLD_API_KEY`                |  ●  |  ●  |           | Inworld                  |
 | `XAI_API_KEY`                    |  ●  |  ●  |           | xAI                      |
+| `SARJ_STT_API_KEY`               |  ●  |     |           | Sarj (STT)               |
+| `SARJ_TTS_API_KEY`               |     |  ●  |           | Sarj (TTS)               |
 | `CARTESIA_API_KEY`               |  ●  |  ●  |           | Cartesia                 |
 | `DEEPGRAM_API_KEY`               |  ●  |     |           | Deepgram                 |
 | `ASSEMBLY_API_KEY`               |  ●  |     |           | AssemblyAI               |
@@ -112,14 +114,14 @@ The frontend reads per-provider languages and capabilities from the backend (`/c
 
 ### `stt/` — real-time speech-to-text
 
-- **Providers (13):** `soniox`, `openai`, `deepgram`, `assembly`, `google`, `azure`, `speechmatics`, `cartesia`, `elevenlabs`, `meta`, `smallest`, `xai`, `inworld`.
+- **Providers (14):** `soniox`, `openai`, `deepgram`, `assembly`, `google`, `azure`, `speechmatics`, `cartesia`, `elevenlabs`, `meta`, `smallest`, `xai`, `inworld`, `sarj`.
 - **Notable models:** Soniox `stt-rt-v5`, OpenAI `gpt-4o-transcribe`, Deepgram `nova-3`, AssemblyAI `universal-3-5-pro`, Google `gemini-3.5-transcribe-live`, Cartesia `ink-2`, ElevenLabs `scribe_v2_realtime`, Speechmatics `enhanced`.
 - **Endpoints:** `WS /compare/api/compare-websocket`, `GET /compare/api/providers-features`, `GET /compare/api/language-support`, `GET /compare/api/soniox-model`, `GET /.well-known/health/soniox-compare`, `GET /.well-known/version/soniox-compare`.
 - **App-specific:** per-provider input-language maps live in `stt/transcription_languages/*.json`; `providers/audio.py` holds a `soxr` streaming resampler for providers needing a fixed sample rate.
 
 ### `tts/` — text-to-speech (REST)
 
-- **Providers (11):** `soniox`, `google`, `openai`, `elevenlabs:v4`, `elevenlabs`, `fish`, `inworld`, `xai`, `cartesia`, `azure`, `smallest:pro`.
+- **Providers (12):** `soniox`, `google`, `openai`, `elevenlabs:v4`, `elevenlabs`, `fish`, `inworld`, `xai`, `cartesia`, `azure`, `smallest:pro`, `sarj`.
 - **Notable models:** Soniox `tts-rt-v2`, OpenAI `gpt-4o-mini-tts`, ElevenLabs `eleven_v4` / `eleven_v3`, Google `gemini-2.5-flash-tts`, Fish Audio `s2.1-pro`, Inworld `inworld-tts-2`, xAI `tts-v1`, Cartesia `sonic-3.6`, Azure Dragon HD (`en-US-Ava:DragonHDOmniLatestNeural`).
 - **Endpoints:** `GET /compare/api/tts` (query `text` ≤ 256 chars, `provider`, `language`; returns `audio/mpeg`), `GET /compare/api/config`, `GET /.well-known/health/soniox-tts-compare`, `GET /.well-known/version/soniox-tts-compare`.
 - **App-specific:** `MAX_TEXT_LENGTH = 256`; `languages.py` maps Soniox language codes to each provider's codes; curated per-language sample texts live in `frontend/src/lib/samples.ts`.
@@ -146,6 +148,8 @@ Keys are only required for the providers you actually run; a missing key disable
 | `FISH_API_KEY`                   |     |  ●  |           | Fish Audio              |
 | `INWORLD_API_KEY`                |  ●  |  ●  |           | Inworld                 |
 | `XAI_API_KEY`                    |  ●  |  ●  |           | xAI                     |
+| `SARJ_STT_API_KEY`               |  ●  |     |           | Sarj (STT)              |
+| `SARJ_TTS_API_KEY`               |     |  ●  |           | Sarj (TTS)              |
 | `CARTESIA_API_KEY`               |  ●  |  ●  |           | Cartesia                |
 | `DEEPGRAM_API_KEY`               |  ●  |     |           | Deepgram                |
 | `ASSEMBLY_API_KEY`               |  ●  |     |           | AssemblyAI              |
