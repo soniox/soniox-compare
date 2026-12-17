@@ -26,7 +26,9 @@ export interface ProviderPricing {
 // pricing pages and converted to a per-hour rate. They are meant for a rough
 // side-by-side estimate, not billing. Re-check the numbers (and bump
 // `updatedAt`) whenever a provider changes its pricing.
-export const PROVIDER_PRICING: Record<ProviderName, ProviderPricing> = {
+// Partial: a provider with no public list price (e.g. Sarj, priced per
+// contract) has no entry, and its card shows no cost estimate.
+export const PROVIDER_PRICING: Partial<Record<ProviderName, ProviderPricing>> = {
   soniox: {
     pricePerHour: 0.12,
     tooltip: {

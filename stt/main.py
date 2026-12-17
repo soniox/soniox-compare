@@ -33,6 +33,7 @@ from providers.meta import MetaProvider
 from providers.smallest import SmallestProvider
 from providers.inworld import InworldProvider
 from providers.xai import XaiProvider
+from providers.sarj import SarjProvider
 
 from providers.config import ProviderParams
 
@@ -52,6 +53,7 @@ PROVIDER_MAP: Dict[str, type[BaseProvider]] = {
     "smallest": SmallestProvider,
     "xai": XaiProvider,
     "inworld": InworldProvider,
+    "sarj": SarjProvider,
 }
 
 load_dotenv()

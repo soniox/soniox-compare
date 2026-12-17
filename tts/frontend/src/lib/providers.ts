@@ -22,6 +22,7 @@ export const PROVIDERS = [
   // backend provider stays wired, so this is one line to undo.
   // "smallest",
   "smallest:pro",
+  "sarj",
 ] as const;
 
 export type ProviderName = (typeof PROVIDERS)[number];
@@ -45,6 +46,7 @@ export const PROVIDER_DISPLAY_NAMES: Record<ProviderGroup, string> = {
   deepgram: "Deepgram",
   azure: "Azure",
   smallest: "Smallest AI",
+  sarj: "Sarj",
 };
 
 export const PROVIDER_MODELS: Record<ProviderName, string> = {
@@ -66,6 +68,7 @@ export const PROVIDER_MODELS: Record<ProviderName, string> = {
   azure: "dragon-hd-omni",
   // smallest: "lightning_v3.1",
   "smallest:pro": "lightning_v3.1_pro",
+  sarj: "sarj-tts",
 };
 
 const PROVIDER_ICON_FILES: Record<ProviderGroup, string> = {
@@ -80,6 +83,7 @@ const PROVIDER_ICON_FILES: Record<ProviderGroup, string> = {
   deepgram: "deepgram-icon.svg",
   azure: "azure-icon.svg",
   smallest: "smallest-icon.svg",
+  sarj: "sarj-icon.png",
 };
 
 export const getProviderIcon = (provider: ProviderName): string =>

@@ -21,6 +21,7 @@ from providers import (
     google,
     inworld,
     openai,
+    sarj,
     smallest,
     soniox,
     xai,
@@ -44,6 +45,7 @@ PROVIDER_MAP = {
     "smallest": smallest.generate,
     "smallest:pro": partial(smallest.generate, key="smallest:pro"),
     "xai": xai.generate,
+    "sarj": sarj.generate,
 }
 
 load_dotenv()

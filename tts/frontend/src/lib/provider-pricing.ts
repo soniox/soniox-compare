@@ -200,6 +200,18 @@ export const PROVIDER_PRICING: Record<ProviderName, ProviderPricing> = {
       updatedAt: "September 2026",
     },
   },
+  // No public list price: Sarj TTS is priced per contract. A zero
+  // pricePerHour makes getProviderPricing return undefined, so the card shows
+  // no cost estimate rather than a made-up one.
+  sarj: {
+    billing: "characters",
+    pricePerThousandChars: 0,
+    pricePerHour: 0,
+    tooltip: {
+      description: "No public list price; priced per contract.",
+      updatedAt: "December 2026",
+    },
+  },
 };
 
 export const getProviderPricing = (
